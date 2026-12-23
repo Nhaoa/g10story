@@ -1,0 +1,86 @@
+[
+  {
+    "id": "g10-cam-001",
+    "sku": "G10-CAM-001",
+    "name": "Camiseta Listra Urbana Black & White",
+    "category": "Camisetas",
+    "price": 119.9,
+    "description": "Modelagem contemporânea em algodão penteado fio 30.1 com listras verticais de alto contraste e gola reforçada em ribana preta.",
+    "image": "/src/assets/images/product_striped_jersey_tee_1796669822264.jpg",
+    "images": [
+      "/src/assets/images/product_striped_jersey_tee_1796669822264.jpg"
+    ],
+    "sizes": ["P", "M", "G", "GG"],
+    "featured": true
+  },
+  {
+    "id": "g10-cam-002",
+    "sku": "G10-CAM-002",
+    "name": "Camiseta Oversized Essential Gold",
+    "category": "Camisetas",
+    "price": 129.9,
+    "description": "Malha pesada 220g/m² com caimento amplo estruturado, costura tonal nos ombros e bordado minimalista dourado no peito.",
+    "image": "/src/assets/images/product_oversized_black_tee_1796669823335.jpg",
+    "images": [
+      "/src/assets/images/product_oversized_black_tee_1796669823335.jpg"
+    ],
+    "sizes": ["P", "M", "G", "GG"],
+    "featured": true
+  },
+  {
+    "id": "g10-pol-003",
+    "sku": "G10-POL-003",
+    "name": "Polo Piquet Grafite Detalhe Dourado",
+    "category": "Polos",
+    "price": 159.9,
+    "description": "Tecido piquet respirável de toque macio em tom grafite profundo, acabamento champagne gold na gola e punhos com corte slim.",
+    "image": "/src/assets/images/product_polo_piquet_graphite_1796669825321.jpg",
+    "images": [
+      "/src/assets/images/product_polo_piquet_graphite_1796669825321.jpg"
+    ],
+    "sizes": ["P", "M", "G", "GG"],
+    "featured": true
+  },
+  {
+    "id": "g10-ber-004",
+    "sku": "G10-BER-004",
+    "name": "Bermuda Sarja Chino Areia",
+    "category": "Bermudas",
+    "price": 149.9,
+    "description": "Sarja com elastano de alta durabilidade, bolsos faca alinhados, botão tartaruga e caimento sob medida para composições casuais.",
+    "image": "/src/assets/images/product_beige_chino_shorts_1796669825542.jpg",
+    "images": [
+      "/src/assets/images/product_beige_chino_shorts_1796669825542.jpg"
+    ],
+    "sizes": ["38", "40", "42", "44"],
+    "featured": false
+  },
+  {
+    "id": "g10-cal-005",
+    "sku": "G10-CAL-005",
+    "name": "Tênis Urban Low Couro Branco & Ônix",
+    "category": "Calçados",
+    "price": 289.9,
+    "description": "Cabedal em couro liso branco fosco, detalhe traseiro preto ônix, ponteiras metálicas douradas e solado caixa de alta aderência.",
+    "image": "/src/assets/images/product_urban_leather_sneaker_1796669827157.jpg",
+    "images": [
+      "/src/assets/images/product_urban_leather_sneaker_1796669827157.jpg"
+    ],
+    "sizes": ["39", "40", "41", "42", "43"],
+    "featured": false
+  },
+  {
+    "id": "g10-ace-006",
+    "sku": "G10-ACE-006",
+    "name": "Kit Boné Estruturado & Relógio Cronógrafo Gold",
+    "category": "Acessórios",
+    "price": 219.9,
+    "description": "Combinação exclusiva G10: boné preto estruturado aba curva com ajuste traseiro e relógio cronógrafo preto fosco com mostrador dourado.",
+    "image": "/src/assets/images/product_black_gold_cap_watch_1796669827019.jpg",
+    "images": [
+      "/src/assets/images/product_black_gold_cap_watch_1796669827019.jpg"
+    ],
+    "sizes": ["Único"],
+    "featured": false
+  }
+]

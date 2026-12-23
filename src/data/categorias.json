@@ -1,0 +1,27 @@
+[
+  {
+    "id": "cat-camisetas",
+    "name": "Camisetas",
+    "description": "Oversized, básicas premium e estampas urbanas em algodão de alta gramatura."
+  },
+  {
+    "id": "cat-polos",
+    "name": "Polos",
+    "description": "Corte slim em piquet respirável com acabamentos refinados."
+  },
+  {
+    "id": "cat-bermudas",
+    "name": "Bermudas",
+    "description": "Sarja chino e modelagens casuais com caimento alinhado."
+  },
+  {
+    "id": "cat-calcados",
+    "name": "Calçados",
+    "description": "Tênis urbanos em couro e modelos versáteis para o dia a dia."
+  },
+  {
+    "id": "cat-acessorios",
+    "name": "Acessórios",
+    "description": "Bonés estruturados, relógios e detalhes que completam o visual."
+  }
+]

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="G10 Story">
+  <rect width="512" height="512" rx="96" fill="#0B0B0D"/>
+  <rect x="28" y="28" width="456" height="456" rx="74" fill="none" stroke="#D9A73E" stroke-opacity="0.4" stroke-width="8"/>
+  <text x="256" y="294" text-anchor="middle" font-family="Outfit, system-ui, sans-serif" font-weight="800" font-size="184" letter-spacing="-8" fill="#D9A73E">G10</text>
+  <text x="256" y="366" text-anchor="middle" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-weight="600" font-size="44" letter-spacing="10" fill="#F5F4F0">STORY</text>
+</svg>
