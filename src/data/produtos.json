@@ -1,24 +1,5 @@
 [
   {
-    "id": "g10-pol-003",
-    "sku": "G10-POL-003",
-    "name": "Polo Piquet Grafite Detalhe Dourado",
-    "category": "Polos",
-    "price": 159.9,
-    "description": "Tecido piquet respirável de toque macio em tom grafite profundo, acabamento champagne gold na gola e punhos com corte slim.",
-    "image": "/src/assets/images/product_polo_piquet_graphite_1796669825321.jpg",
-    "images": [
-      "/src/assets/images/product_polo_piquet_graphite_1796669825321.jpg"
-    ],
-    "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-    ],
-    "featured": true
-  },
-  {
     "id": "g10-ber-004",
     "sku": "G10-BER-004",
     "name": "Bermuda Sarja Chino Areia",
