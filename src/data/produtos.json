@@ -1,24 +1,5 @@
 [
   {
-    "id": "g10-cam-002",
-    "sku": "G10-CAM-002",
-    "name": "Camiseta Oversized Essential Gold",
-    "category": "Camisetas",
-    "price": 129.9,
-    "description": "Malha pesada 220g/m² com caimento amplo estruturado, costura tonal nos ombros e bordado minimalista dourado no peito.",
-    "image": "/src/assets/images/product_oversized_black_tee_1796669823335.jpg",
-    "images": [
-      "/src/assets/images/product_oversized_black_tee_1796669823335.jpg"
-    ],
-    "sizes": [
-      "P",
-      "M",
-      "G",
-      "GG"
-    ],
-    "featured": true
-  },
-  {
     "id": "g10-pol-003",
     "sku": "G10-POL-003",
     "name": "Polo Piquet Grafite Detalhe Dourado",
