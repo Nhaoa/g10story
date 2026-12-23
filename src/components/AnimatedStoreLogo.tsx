@@ -1,6 +1,7 @@
 import { RotateCcw } from 'lucide-react';
 import { motion, useReducedMotion } from 'motion/react';
 import { useState } from 'react';
+import { resolveAssetUrl } from '../utils/assetPath';
 
 interface AnimatedStoreLogoProps {
   showReplayControl?: boolean;
@@ -51,7 +52,7 @@ export function AnimatedStoreLogo({
 
         {/* Element 1: Gold Letter G */}
         <motion.img
-          src="/assets/logo/g10-layer-g.png"
+          src={resolveAssetUrl('/assets/logo/g10-layer-g.png')}
           alt=""
           aria-hidden="true"
           referrerPolicy="no-referrer"
@@ -61,7 +62,7 @@ export function AnimatedStoreLogo({
 
         {/* Element 2: Gold Number 1 */}
         <motion.img
-          src="/assets/logo/g10-layer-1.png"
+          src={resolveAssetUrl('/assets/logo/g10-layer-1.png')}
           alt=""
           aria-hidden="true"
           referrerPolicy="no-referrer"
@@ -71,7 +72,7 @@ export function AnimatedStoreLogo({
 
         {/* Element 3: Gold Number 0 */}
         <motion.img
-          src="/assets/logo/g10-layer-0.png"
+          src={resolveAssetUrl('/assets/logo/g10-layer-0.png')}
           alt=""
           aria-hidden="true"
           referrerPolicy="no-referrer"
@@ -81,7 +82,7 @@ export function AnimatedStoreLogo({
 
         {/* Element 4: Wolf Emblem */}
         <motion.img
-          src="/assets/logo/g10-layer-wolf.png"
+          src={resolveAssetUrl('/assets/logo/g10-layer-wolf.png')}
           alt=""
           aria-hidden="true"
           referrerPolicy="no-referrer"
@@ -91,7 +92,7 @@ export function AnimatedStoreLogo({
 
         {/* Element 5: Script Story Wordmark (Foreground) */}
         <motion.img
-          src="/assets/logo/g10-layer-story.png"
+          src={resolveAssetUrl('/assets/logo/g10-layer-story.png')}
           alt=""
           aria-hidden="true"
           referrerPolicy="no-referrer"

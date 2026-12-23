@@ -5,6 +5,7 @@ import {
   DEFAULT_CATEGORIES,
   STORE_CONFIG,
 } from '../data/defaultCatalog';
+import { resolveAssetUrl } from './assetPath';
 import {
   buildWhatsAppOrderMessage,
   buildWhatsAppUrl,
@@ -150,5 +151,28 @@ test('buildWhatsAppOrderMessage includes product image, name, size, total, and d
   const url = buildWhatsAppUrl(STORE_CONFIG.whatsappNumber, msg);
   assert.ok(
     url.startsWith('https://api.whatsapp.com/send?phone=5591981918983&text='),
+  );
+});
+
+test('resolveAssetUrl supports root and GitHub Pages subpath bases without double-prefixing', () => {
+  assert.equal(
+    resolveAssetUrl('/assets/logo/g10-layer-g.png', '/'),
+    '/assets/logo/g10-layer-g.png',
+  );
+  assert.equal(
+    resolveAssetUrl('/assets/logo/g10-layer-g.png', '/g10story/'),
+    '/g10story/assets/logo/g10-layer-g.png',
+  );
+  assert.equal(
+    resolveAssetUrl('/g10story/uploads/foto.jpg', '/g10story/'),
+    '/g10story/uploads/foto.jpg',
+  );
+  assert.equal(
+    resolveAssetUrl('https://cdn.example.com/item.jpg', '/g10story/'),
+    'https://cdn.example.com/item.jpg',
+  );
+  assert.equal(
+    resolveAssetUrl('data:image/jpeg;base64,abc', '/g10story/'),
+    'data:image/jpeg;base64,abc',
   );
 });

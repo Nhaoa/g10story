@@ -19,6 +19,7 @@ import type {
   LocalOrder,
   PaymentMethod,
 } from '../types/store';
+import { resolveAssetUrl } from '../utils/assetPath';
 import {
   buildWhatsAppOrderMessage,
   buildWhatsAppUrl,
@@ -330,7 +331,7 @@ export function CartDrawer({
                     className="flex gap-3.5 rounded-xl border border-white/[0.08] bg-[#17171B] p-3.5"
                   >
                     <img
-                      src={item.image}
+                      src={resolveAssetUrl(item.image)}
                       alt={item.name}
                       referrerPolicy="no-referrer"
                       className="h-20 w-20 shrink-0 rounded-lg bg-[#1D1D22] object-cover"

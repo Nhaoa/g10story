@@ -7,6 +7,7 @@ import type {
   PaymentMethod,
   Product,
 } from '../types/store';
+import { resolveAssetUrl } from './assetPath';
 
 export function formatCurrencyBRL(value: number): string {
   const safe = Number.isFinite(value) ? value : 0;
@@ -29,7 +30,7 @@ export function getProductImages(product: Product): string[] {
   const seen = new Set<string>();
 
   const pushUnique = (src?: string) => {
-    const cleaned = (src ?? '').trim();
+    const cleaned = resolveAssetUrl(src ?? '');
     if (cleaned && !seen.has(cleaned)) {
       seen.add(cleaned);
       list.push(cleaned);
@@ -240,13 +241,14 @@ export function resolvePublicImageUrl(
   if (!imagePath) return '';
   if (/^https?:\/\//i.test(imagePath)) return imagePath;
   if (imagePath.startsWith('data:')) return '(imagem anexada no catálogo)';
+  const resolvedPath = resolveAssetUrl(imagePath);
   const base =
     origin ??
     (typeof window !== 'undefined' && window.location?.origin
       ? window.location.origin
       : '');
-  if (!base) return imagePath;
-  return `${base.replace(/\/$/, '')}/${imagePath.replace(/^\//, '')}`;
+  if (!base) return resolvedPath;
+  return `${base.replace(/\/$/, '')}/${resolvedPath.replace(/^\//, '')}`;
 }
 
 export interface BuildWhatsAppMessageParams {

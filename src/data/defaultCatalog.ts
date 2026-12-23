@@ -1,4 +1,5 @@
 import type { Category, Product, StoreConfig } from '../types/store';
+import { resolveAssetUrl } from '../utils/assetPath';
 import categoriasData from './categorias.json';
 import produtosData from './produtos.json';
 
@@ -15,8 +16,8 @@ export const STORE_CONFIG: StoreConfig = {
   instagramHandle: '@g10story_reserva',
   instagramUrl: 'https://www.instagram.com/g10story_reserva/',
   mapsQuery: 'Avenida Barão do Rio Branco, 1921, Centro, Castanhal - PA',
-  storefrontImage: '/assets/aistudio/image_e70deb52.png',
-  logoImage: '/assets/logo/g10-logo-full.png',
+  storefrontImage: resolveAssetUrl('/assets/aistudio/image_e70deb52.png'),
+  logoImage: resolveAssetUrl('/assets/logo/g10-logo-full.png'),
 };
 
 export const DEFAULT_CATEGORIES: Category[] = categoriasData as Category[];

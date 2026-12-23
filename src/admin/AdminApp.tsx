@@ -28,6 +28,7 @@ import {
   getProductImages,
   normalizeText,
 } from '../utils/catalogLogic';
+import { getBasePath, resolveAssetUrl } from '../utils/assetPath';
 import {
   addCategoryToList,
   commitGitHubTextFile,
@@ -606,7 +607,7 @@ export function AdminApp() {
             </div>
 
             <a
-              href="/"
+              href={getBasePath()}
               className="inline-flex min-h-[38px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg border border-white/15 px-3.5 py-1.5 text-xs font-medium text-[#D6D4CE] transition-colors hover:border-[#D9A73E]/60 hover:text-[#D9A73E]"
             >
               <span>Voltar para a Loja</span>
@@ -844,7 +845,7 @@ export function AdminApp() {
             </button>
 
             <a
-              href="/"
+              href={getBasePath()}
               className="hidden shrink-0 items-center gap-1 whitespace-nowrap py-2 text-[#A1A09A] transition-colors hover:text-[#D9A73E] sm:inline-flex"
             >
               <span>Ver Loja</span>
@@ -1052,7 +1053,7 @@ export function AdminApp() {
                     >
                       <div className="flex min-w-0 items-center gap-4">
                         <img
-                          src={product.image}
+                          src={resolveAssetUrl(product.image)}
                           alt={product.name}
                           referrerPolicy="no-referrer"
                           className="h-16 w-20 shrink-0 rounded-lg bg-[#1C1C21] object-cover"

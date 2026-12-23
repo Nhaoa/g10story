@@ -1,7 +1,7 @@
 import { Plus, Star, Trash2, Upload, X } from 'lucide-react';
 import { type ChangeEvent, type FormEvent, useEffect, useState } from 'react';
 import type { Category, Product } from '../types/store';
-import { getProductImages } from '../utils/catalogLogic';
+import { resolveAssetUrl } from '../utils/assetPath';
 import { isSafeImageSrc, parsePriceBRL } from '../utils/githubApi';
 import {
   compressProductPhoto,
@@ -90,10 +90,20 @@ export function ProductFormModal({
       setDescription(editingProduct.description);
       setSizes(editingProduct.sizes);
       setFeatured(Boolean(editingProduct.featured));
+      const rawImages = Array.from(
+        new Set(
+          (editingProduct.images && editingProduct.images.length > 0
+            ? editingProduct.images
+            : [editingProduct.image]
+          )
+            .map((src) => src.trim())
+            .filter(Boolean),
+        ),
+      );
       setPhotos(
-        getProductImages(editingProduct).map((src, idx) => ({
+        rawImages.map((src, idx) => ({
           key: `existing-${idx}-${src}`,
-          previewUrl: src,
+          previewUrl: resolveAssetUrl(src),
           existingSrc: src,
         })),
       );
@@ -171,7 +181,7 @@ export function ProductFormModal({
       ...prev,
       {
         key: `url-${Date.now()}-${cleaned}`,
-        previewUrl: cleaned,
+        previewUrl: resolveAssetUrl(cleaned),
         existingSrc: cleaned,
       },
     ]);

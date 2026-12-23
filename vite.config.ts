@@ -6,7 +6,14 @@ import {defineConfig} from 'vite';
 import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
+  const rawBase = (process.env.VITE_BASE_PATH || '/').trim();
+  const normalizedBase =
+    rawBase === '/' || rawBase === ''
+      ? '/'
+      : `/${rawBase.replace(/^\/+|\/+$/g, '')}/`;
+
   return {
+    base: normalizedBase,
     plugins: [
       react(),
       tailwindcss(),
@@ -39,7 +46,7 @@ export default defineConfig(() => {
           'assets/logo/g10-layer-story.png',
         ],
         manifest: {
-          id: '/',
+          id: normalizedBase,
           name: 'G10 Story — Roupas e Acessórios',
           short_name: 'G10 Story',
           description:
@@ -47,24 +54,24 @@ export default defineConfig(() => {
           theme_color: '#0B0B0D',
           background_color: '#0B0B0D',
           display: 'standalone',
-          start_url: '/',
-          scope: '/',
+          start_url: normalizedBase,
+          scope: normalizedBase,
           lang: 'pt-BR',
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: `${normalizedBase}pwa-192x192.png`,
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: `${normalizedBase}pwa-512x512.png`,
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-maskable-512x512.png',
+              src: `${normalizedBase}pwa-maskable-512x512.png`,
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',
@@ -73,7 +80,7 @@ export default defineConfig(() => {
         },
         workbox: {
           globPatterns: ['**/*.{js,css,html,ico,png,jpg,jpeg,svg,woff,woff2}'],
-          navigateFallbackDenylist: [/^\/admin/],
+          navigateFallbackDenylist: [/admin(\.html)?$/],
           maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
           runtimeCaching: [
             {

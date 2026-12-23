@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import { useState } from 'react';
 import type { LocalOrder } from '../types/store';
+import { resolveAssetUrl } from '../utils/assetPath';
 import { formatCurrencyBRL } from '../utils/catalogLogic';
 
 interface OrdersPageProps {
@@ -168,7 +169,7 @@ export function OrdersPage({
                     >
                       <div className="flex min-w-0 items-center gap-3">
                         <img
-                          src={item.image}
+                          src={resolveAssetUrl(item.image)}
                           alt={item.name}
                           referrerPolicy="no-referrer"
                           className="h-10 w-10 shrink-0 rounded-md bg-[#111114] object-cover"
