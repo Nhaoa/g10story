@@ -1,24 +1,5 @@
 [
   {
-    "id": "g10-ber-004",
-    "sku": "G10-BER-004",
-    "name": "Bermuda Sarja Chino Areia",
-    "category": "Bermudas",
-    "price": 149.9,
-    "description": "Sarja com elastano de alta durabilidade, bolsos faca alinhados, botão tartaruga e caimento sob medida para composições casuais.",
-    "image": "/src/assets/images/product_beige_chino_shorts_1796669825542.jpg",
-    "images": [
-      "/src/assets/images/product_beige_chino_shorts_1796669825542.jpg"
-    ],
-    "sizes": [
-      "38",
-      "40",
-      "42",
-      "44"
-    ],
-    "featured": false
-  },
-  {
     "id": "g10-cal-005",
     "sku": "G10-CAL-005",
     "name": "Tênis Urban Low Couro Branco & Ônix",
