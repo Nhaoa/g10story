@@ -49,7 +49,7 @@ export default function App() {
     clearOrderHistory,
   } = useLocalStore();
 
-  const [activeTab, setActiveTab] = useState<AppTab>(readTabFromHash);
+  const [activeTab, setActiveTab] = useState<AppTab>('home');
   const [selectedCatalogCategory, setSelectedCatalogCategory] =
     useState<string>('Todos');
   const [selectedProductId, setSelectedProductId] = useState<string | null>(
@@ -77,6 +77,10 @@ export default function App() {
   );
 
   useEffect(() => {
+    if (typeof window === 'undefined') return;
+    if (window.location.hash && window.location.hash.toLowerCase() !== '#inicio') {
+      window.history.replaceState(null, '', '#inicio');
+    }
     const handleHashChange = () => {
       setActiveTab(readTabFromHash());
     };
